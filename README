@@ -38,33 +38,6 @@ countdown-manager/
 
 ---
 
-## ⚙️ How to Run
-
-1. Clone the repository:
-
-```
-git clone https://github.com/your-username/countdown-manager.git
-```
-
-2. Navigate into the project folder:
-
-```
-cd countdown-manager
-```
-
-3. Open `index.html` in your browser:
-
-```
-Double-click OR Right click → Open with browser
-```
-
----
-
-## 📸 Screenshots
-
-*(Add screenshots here after uploading your project)*
-
----
 
 ## 🎯 Use Cases
 
@@ -91,6 +64,4 @@ Feel free to fork this repo and submit pull requests.
 
 ---
 
-## 📄 License
 
-This project is open-source and available under the **MIT License**.
