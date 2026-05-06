@@ -1,0 +1,96 @@
+# 📅 Event Countdown Manager
+
+A modern, multi-event countdown web application that allows users to create, track, and manage multiple countdown timers with real-time updates.
+
+---
+
+## 🚀 Features
+
+* ⏱️ Create **multiple countdown events**
+* 🏷️ Assign **custom names** to each event
+* 💾 Persistent storage using **localStorage**
+* 🔄 Real-time countdown updates (days, hours, minutes, seconds)
+* 📊 **Progress bar** for each event
+* ⭐ Highlights **urgent events** (less than 24 hours)
+* 🗑️ Delete events easily
+* 🎨 Clean and modern UI
+
+---
+
+## 🛠️ Tech Stack
+
+* **HTML5**
+* **CSS3 (Glassmorphism UI)**
+* **JavaScript (Vanilla JS)**
+* **LocalStorage API**
+
+---
+
+## 📁 Project Structure
+
+```
+countdown-manager/
+│── index.html
+│── style.css
+│── script.js
+│── README.md
+```
+
+---
+
+## ⚙️ How to Run
+
+1. Clone the repository:
+
+```
+git clone https://github.com/your-username/countdown-manager.git
+```
+
+2. Navigate into the project folder:
+
+```
+cd countdown-manager
+```
+
+3. Open `index.html` in your browser:
+
+```
+Double-click OR Right click → Open with browser
+```
+
+---
+
+## 📸 Screenshots
+
+*(Add screenshots here after uploading your project)*
+
+---
+
+## 🎯 Use Cases
+
+* 📘 Exam countdowns
+* 🎂 Birthdays & events
+* 💼 Project deadlines
+* ⏳ Personal reminders
+
+---
+
+## 🔮 Future Improvements
+
+* 🔔 Browser notifications
+* 📱 Mobile responsive enhancements
+* 🌍 Time zone support
+* ☁️ Cloud sync (Firebase)
+* ⚛️ React version
+
+---
+
+## 🙌 Contributing
+
+Feel free to fork this repo and submit pull requests.
+
+---
+
+## 📄 License
+
+This project is open-source and available under the **MIT License**.
