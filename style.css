@@ -1,0 +1,87 @@
+:root {
+  --bg: linear-gradient(135deg, #1fc69d, #0f2027);
+  --card: rgba(255,255,255,0.1);
+  --text: white;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: var(--bg);
+  font-family: Arial, sans-serif;
+  color: var(--text);
+}
+
+.app {
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  background: var(--card);
+  width: 350px;
+  text-align: center;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #00ffaa;
+  color: black;
+}
+
+#event-list {
+  margin-top: 20px;
+}
+
+.event {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.event.urgent {
+  border: 2px solid red;
+}
+
+.event h3 {
+  margin: 0;
+}
+
+.timer-text {
+  margin: 5px 0;
+}
+
+.progress-bar {
+  height: 5px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: lime;
+}
+
+.delete-btn {
+  margin-top: 5px;
+  background: red;
+  color: white;
+}
